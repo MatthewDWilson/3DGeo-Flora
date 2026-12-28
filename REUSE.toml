@@ -1,0 +1,32 @@
+version = 1
+SPDX-PackageName = "3DGeo-Flora"
+SPDX-PackageDownloadLocation = "https://github.com/MatthewDWilson/3DGeo-Flora"
+
+# Text, licences and credits in git.
+[[annotations]]
+path = ["README.md", "CHANGELOG.md", "ATTRIBUTION.md", "REUSE.toml", ".gitignore"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "3DGeo-Flora contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Code and scripts (none yet; anything added under these paths).
+[[annotations]]
+path = ["scripts/**", "tools/**", "**/*.py", "**/*.mjs", "**/*.js"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "3DGeo-Flora contributors"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+# The catalogue and model settings.
+[[annotations]]
+path = ["catalogue/**", "presets/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "3DGeo-Flora contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Release assets, as unpacked: exported models (EZ-Tree output, MIT notice kept) and adapted textures.
+# Each texture's source credit and licence are in ATTRIBUTION.md.
+[[annotations]]
+path = ["models/**", "textures/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = ["3DGeo-Flora contributors", "2024 Daniel Greenheck (EZ-Tree)"]
+SPDX-License-Identifier = "CC-BY-4.0 AND MIT"

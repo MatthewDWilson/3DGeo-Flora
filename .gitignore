@@ -1,0 +1,16 @@
+# Model files are release assets, never committed.
+*.zip
+*.bin
+*.glb
+*.gltf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.ktx2
+/models/
+/textures/
+/build/
+/dist/
+__pycache__/
+.DS_Store
