@@ -34,7 +34,8 @@ The library version in the zip must match the `library.lock` of the 3DGeo-Tiles 
 |---|---|
 | Code and scripts | [AGPL-3.0-or-later](LICENSES/AGPL-3.0-or-later.txt) |
 | Models, adapted textures and the catalogue | [CC BY 4.0](LICENSES/CC-BY-4.0.txt): credit "3DGeo-Flora contributors" and link this repository |
-| EZ-Tree, which generated the exported models | [MIT](LICENSES/MIT.txt). Its notice must be kept with the models. |
+| EZ-Tree, which generated 264 of the 265 exported models | [MIT](LICENSES/MIT.txt). Its notice must be kept with the models. |
+| The jacaranda, simplified from Poly Haven's `jacaranda_tree` by Rico Cilliers | CC0 |
 
 Every texture is adapted from a source under CC0, CC BY or public domain, and each keeps its own credit and licence ([ATTRIBUTION.md](ATTRIBUTION.md), also inside each release). Nothing in the library is share-alike or non-commercial. [REUSE.toml](REUSE.toml) maps the files to their licences.
 

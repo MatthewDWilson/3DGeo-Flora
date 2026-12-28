@@ -2,7 +2,7 @@
 
 ## Tree models
 
-265 models in `models/` were exported from EZ-Tree (https://github.com/dgreenheck/ez-tree, version 1.1.0) with this project's settings. EZ-Tree is under the MIT licence; its notice follows and must be kept with these files.
+264 of the 265 models in `models/` were exported from EZ-Tree (https://github.com/dgreenheck/ez-tree, version 1.1.0) with this project's settings. EZ-Tree is under the MIT licence; its notice follows and must be kept with these files.
 
 ```
 MIT License
@@ -27,6 +27,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+The 265th, `jacaranda`, is simplified from Poly Haven's `jacaranda_tree` (1k glTF) by Rico Cilliers, CC0 (https://polyhaven.com/a/jacaranda_tree), with leaf cards made here.
 
 ## Texture sources
 
