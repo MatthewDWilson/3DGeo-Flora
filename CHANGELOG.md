@@ -2,6 +2,20 @@
 
 The library's own version follows the `library.lock` of [3DGeo-Tiles](https://github.com/MatthewDWilson/3DGeo-Tiles). Each model will gain its own version under ADR 0149. The history before 1.38.0 is in 3DGeo-Tiles' `packages/core/src/three_dgeo_tiles/vegetation/library/CHANGELOG.md`.
 
+## [1.45.0] — 2026-12-30
+
+- **First per-model release** (ADR 0149): 880 files, 252.8 MB. It matches 3DGeo-Tiles 0.269.0 (library 1.45.0, commit 35b6d028), and it holds:
+  - 425 models, one zip each (`<model>-<version>.zip`, with a `LICENCE.txt`), all at version 1.0.0. The models made in code are packed too, so the release holds the whole library;
+  - 450 textures, each named by its sha256;
+  - `library-lock.json` (every file's address and sha256, and each model's version, digest, licence and credit), the catalogue files and `ATTRIBUTION.md`.
+- **New since 1.42.0:**
+  - each model's own version and credit;
+  - each texture's source title, and its credit as the source words it;
+  - kānuka, young kānuka and mānuka;
+  - the wetland plants raupō, kuawa, pūrei, wīwī and oioi.
+- **Check:** downloaded back, every file's sha256 matches the lock, and `library_release.py --check` gives 0 errors. Lock sha256 `11070ad6bc74c1798de070c098c2a10aa714c6a85c59cdb6606b78cb6391885c`.
+- **Builds still use the 1.42.0 zip** until 3DGeo-Tiles fetches from the lock.
+
 ## [1.42.0] — 2026-12-30
 
 - **Early release refreshed to library 1.42.0,** `3dgeo-flora-trees-1.42.0.zip` (241.0 MB). It matches 3DGeo-Tiles 0.260.0 (library 1.42.0, commit b817bba2), and it holds:
