@@ -1,4 +1,4 @@
-# Credits for the 3DGeo-Flora plant library 1.48.0
+# Credits for the 3DGeo-Flora plant library 1.49.0
 
 ## Models
 
@@ -15,6 +15,7 @@
 | acer_small | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | aesculus_medium | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | aesculus_small | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
+| agapanthus | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | agave_americana | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | agave_americana_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | agave_attenuata | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
@@ -44,6 +45,8 @@
 | attalea_palm | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | azadirachta_medium | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | azadirachta_small | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
+| azalea | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
+| azalea_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | babassu_palm | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | bamboo | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | banksia_medium | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
@@ -58,6 +61,7 @@
 | betula_medium | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | betula_small | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | bilberry | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
+| bird_of_paradise | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | bluestem_little | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | bougainvillea | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | bougainvillea_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
@@ -84,6 +88,8 @@
 | calocedrus_small | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | calotropis | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | calotropis_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
+| camellia | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
+| camellia_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | candelabra_euphorbia | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | canopy_filler_0 | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | canopy_filler_1 | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
@@ -131,6 +137,8 @@
 | crataegus_medium | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | crataegus_small | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | creosote | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
+| croton | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
+| croton_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | crown_fern | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | crownshaft_palm | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | cryptomeria_medium | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
@@ -209,6 +217,8 @@
 | ilex_medium | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | ilex_small | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | iriartea_palm | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
+| ixora | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
+| ixora_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | jacaranda | 1.0.0 | CC0-1.0 | Poly Haven, Rico Cilliers (CC0); simplified by 3DGeo-Flora contributors |
 | juglans_medium | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | juglans_small | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
@@ -230,6 +240,8 @@
 | lagerstroemia_small | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | lagunaria_medium | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | lagunaria_small | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
+| lantana | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
+| lantana_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | larix_medium | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | larix_small | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | lavender | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
@@ -370,10 +382,13 @@
 | rose_bush_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | rose_rugosa | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | rose_rugosa_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
+| rosemary | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
+| rosemary_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | ruschia | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | ruschia_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | sagebrush | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | sagebrush_low | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
+| sago_cycad | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | saguaro | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | salix_babylonica | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | salix_medium | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
@@ -391,6 +406,7 @@
 | shorea_robusta | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | silk_floss | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | snag | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
+| snake_plant | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | socratea_palm | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors |
 | sophora_medium | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
 | sophora_small | 1.0.0 | CC-BY-4.0 | 3DGeo-Flora contributors; geometry generated with EZ-Tree (MIT); notice kept |
@@ -656,11 +672,15 @@ Every texture made from a photo or a print was cropped, cut out or recoloured fr
 | bark_umbellularia.png | `0160a2fe8be5` | [Umbellularia californica trunk and bark Briones Preserve 6.jpg](<https://commons.wikimedia.org/wiki/File:Umbellularia_californica_trunk_and_bark_Briones_Preserve_6.jpg>) | Awinch1001 | CC BY 4.0 |
 | bark_vachellia_xanthophloea.png | `0f3f67dab4ee` | [iNaturalist photo 346710949 (observation 196931601)](<https://www.inaturalist.org/photos/346710949>) | Elena_Sherehora (iNaturalist sherehora) | CC BY 4.0 |
 | bark_zelkova.png | `f85380da47bd` | [iNaturalist photo 171156091](<https://www.inaturalist.org/observations/102395939>) | (c) Marco Mussita, some rights reserved (CC BY) | CC BY 4.0 |
+| flower_agapanthus.png | `3bfb54e17eca` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| flower_azalea.png | `03574aa4e46c` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_barrel_cactus.png | `ffa0f0b25fea` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| flower_bird_of_paradise.png | `8666636b519d` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_bluestem_little.png | `23444dc318a0` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_bougainvillea.png | `5e525c4992be` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_brittlebush.png | `c8794f539d5f` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_calotropis.png | `58bbd621b4a1` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| flower_camellia.png | `fef16ce781f5` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_cassia.png | `041c72d485b8` | [iNaturalist photo 10643975 (observation 8037406)](<https://www.inaturalist.org/observations/8037406>) | Marco Mussita | CC BY 4.0 |
 | flower_deergrass.png | `2e4db712c66d` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_desert_bunchgrass.png | `bcc275b3cba4` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
@@ -672,7 +692,9 @@ Every texture made from a photo or a print was cropped, cut out or recoloured fr
 | flower_hibiscus.png | `435e701ef042` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_hydrangea.png | `5bc94cf1fd19` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_hydrangea_paniculata.png | `fe2feb7cad9d` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| flower_ixora.png | `7caab05f55cc` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_kanuka.png | `796f1ce538d2` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| flower_lantana.png | `a5245992b0e1` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_lavender.png | `25bac755be3f` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_lavender_large.png | `899e0a657987` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_manuka.png | `c7eda313668c` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
@@ -686,6 +708,7 @@ Every texture made from a photo or a print was cropped, cut out or recoloured fr
 | flower_raupo.png | `e16b1a52f712` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_rose_bush.png | `ad53f69d4cf3` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_rose_rugosa.png | `7459a1abc883` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| flower_rosemary.png | `e68412f7053b` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_ruschia.png | `cf733cd84b8b` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_sagebrush.png | `ea00b75ca960` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | flower_sotol.png | `670e49c7cc95` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
@@ -715,6 +738,7 @@ Every texture made from a photo or a print was cropped, cut out or recoloured fr
 | leaf_adansonia.png | `c031a1c3b731` | [Starr 070727-7660 Adansonia digitata.jpg](<https://commons.wikimedia.org/wiki/File:Starr_070727-7660_Adansonia_digitata.jpg>) | Forest & Kim Starr | CC BY 3.0 |
 | leaf_aesculus.png | `d9b0ccc5e21f` | [Naturalis Biodiversity Center - L.0939713 - Prange, J.M. - Aesculus hippocastanum Linnaeus - Artwork.jpeg](<https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_L.0939713_-_Prange,_J.M._-_Aesculus_hippocastanum_Linnaeus_-_Artwork.jpeg>) | J. M. Prange (artwork); Naturalis Biodiversity Center | CC0 1.0 |
 | leaf_aesculus_blossom.png | `f4e269d95e13` | [iNaturalist photo 70937111](<https://www.inaturalist.org/observations/44760277>) | Florencia Grattarola | CC BY 4.0 |
+| leaf_agapanthus.png | `f02943ce692d` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_ailanthus.png | `1ac6c1cac284` | [American medicinal plants (Plate 35) (6025396753).jpg](<https://commons.wikimedia.org/wiki/File:American_medicinal_plants_(Plate_35)_(6025396753).jpg>) | Millspaugh, Charles Frederick | Public domain |
 | leaf_albizia.png | `fd13db40f2d0` | [Naturalis Biodiversity Center - RMNH.ART.835 - Albizia julibrissin - Yūshi Ishizaki - Cock Blomhoff Collection - pencil drawing - water colour.jpg](<https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.835_-_Albizia_julibrissin_-_Y%C5%ABshi_Ishizaki_-_Cock_Blomhoff_Collection_-_pencil_drawing_-_water_colour.jpg>) | Ishizaki Yūshi | Public domain |
 | leaf_alnus.png | `a78a60735fde` | [Aulne commun (2)a.jpg](<https://commons.wikimedia.org/wiki/File:Aulne_commun_(2)a.jpg>) | Vatadoshu | CC0 1.0 |
@@ -732,6 +756,7 @@ Every texture made from a photo or a print was cropped, cut out or recoloured fr
 | leaf_bauhinia.png | `e460bde9b33b` | [(Bauhimia), da Coleção Brasiliana Iconográfica.jpg](<https://commons.wikimedia.org/wiki/File:(Bauhimia),_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg>) | Unknown (Brasiliana Iconográfica collection) | Public domain |
 | leaf_betula.png | `c02a69885ce1` | [Betula Alba (Canoe Birch) in Billings-Kittredge Herbaria (754f06fa-dceb-45f2-b054-10547ad39e92).tif](<https://commons.wikimedia.org/wiki/File:Betula_Alba_(Canoe_Birch)_in_Billings-Kittredge_Herbaria_(754f06fa-dceb-45f2-b054-10547ad39e92).tif>) | NPS/Boston Photo Imaging | Public domain |
 | leaf_bilberry.png | `8807f3d59fbb` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_bird_of_paradise.png | `dea1648837e1` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_brachychiton.png | `d3c257c2f06f` | [Brachychiton populneus (Schott and Endl.) R.Br. (AM AK356279).jpg](<https://commons.wikimedia.org/wiki/File:Brachychiton_populneus_(Schott_and_Endl.)_R.Br._(AM_AK356279).jpg>) | Sykes, Bill | CC BY 4.0 |
 | leaf_bracken.png | `14fe068a7b47` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_bramble.png | `55788bdc3977` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
@@ -886,6 +911,7 @@ Every texture made from a photo or a print was cropped, cut out or recoloured fr
 | leaf_quillaja.png | `480c2805f217` | [RBGE herbarium specimen E00822498](<https://data.rbge.org.uk/herb/E00822498>) | Royal Botanic Garden Edinburgh, specimen E00822498 (CC0) | CC0 1.0 |
 | leaf_robinia.png | `c6cc17a4d5a3` | [NAS-076 Robinia pseudoacacia.png](<https://commons.wikimedia.org/wiki/File:NAS-076_Robinia_pseudoacacia.png>) | Pancrace Bessa (illustrator); François André Michaux (book author) | Public domain |
 | leaf_robinia_blossom.png | `60ec7e7a6ef9` | [iNaturalist photo 383250236](<https://www.inaturalist.org/observations/216692876>) | Patricia Pennington | CC BY 4.0 |
+| leaf_sago_cycad.png | `ecbebc792665` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_salix.png | `63248650809f` | [Salix alba scanned leaves2.png](<https://commons.wikimedia.org/wiki/File:Salix_alba_scanned_leaves2.png>) | Andrikkos | CC0 1.0 |
 | leaf_sambucus.png | `b9f66c2a8843` | [Sambucus nigra L. (AM AK347347).jpg](<https://commons.wikimedia.org/wiki/File:Sambucus_nigra_L._(AM_AK347347).jpg>) | Steve Benham | CC BY 4.0 |
 | leaf_schinus.png | `9ff78f80e9ab` | [Curtis's botanical magazine (Plate 3339) (8202177281).jpg](<https://commons.wikimedia.org/wiki/File:Curtis%27s_botanical_magazine_(Plate_3339)_(8202177281).jpg>) | Curtis's Botanical Magazine (William Curtis), plate drawn by J. D. C. Sowerby; scan Bentham-Moxon Trust | Public domain |
@@ -896,38 +922,49 @@ Every texture made from a photo or a print was cropped, cut out or recoloured fr
 | leaf_shrub_agave_americana.png | `f954585a1f55` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_agave_attenuata.png | `4eb58b5cbf05` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_aloe_maculata.png | `71c2479f3fe2` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_shrub_azalea.png | `7dad2e175ebb` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_bougainvillea.png | `618db7b58f40` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_brittlebush.png | `e1f816c3e3d6` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_buxus.png | `106174e97c7b` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_buxus_ball.png | `1334a5c0e25f` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_calotropis.png | `514b5daca9aa` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_shrub_camellia.png | `c3396e2203aa` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_shrub_core_azalea.png | `e7826a91686d` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_bougainvillea.png | `c76e328c3a3e` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_box.png | `9706e15860e9` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_bright.png | `58d21d681c46` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_brittlebush.png | `0035407d89db` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_buxus.png | `41b97bc5b321` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_calotropis.png | `1e18d619c6a1` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_shrub_core_camellia.png | `e54948993dc2` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_shrub_core_croton.png | `67fc3ace97ce` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_grey.png | `1769fccf4ae5` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_hebe.png | `a5931aeb4b38` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_hebe_box.png | `93405cd4ffc3` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_hibiscus.png | `dfa85133f7a2` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_hydrangea.png | `0bd022b0e490` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_hydrangea_paniculata.png | `9b51cb8b918b` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_shrub_core_ixora.png | `c9c7addbf887` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_shrub_core_lantana.png | `aacb3ec379c0` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_oleander.png | `25cac3729012` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_photinia.png | `6861e6b931ce` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_pittosporum_kohuhu.png | `391cf38e5885` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_pittosporum_tobira.png | `4fdfa5358e49` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_rose_rugosa.png | `52fc3f0d1e97` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_shrub_core_rosemary.png | `5e21a05c5288` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_ruschia.png | `a852c2cf114c` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_sagebrush.png | `6bb890ef38d4` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_tamarisk.png | `3062ae960b71` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_viburnum_opulus.png | `326a969e253b` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_core_viburnum_tinus.png | `7f53a86ac26d` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_shrub_croton.png | `02a3c1b80d3d` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_hebe.png | `f28e117fc89b` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_hebe_box.png | `fc5e8ecd95cb` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_hibiscus.png | `c44930e282eb` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_hydrangea.png | `83270a3b2479` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_hydrangea_paniculata.png | `f1250de30075` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_shrub_ixora.png | `e4aa218801e4` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_shrub_lantana.png | `dba99647c634` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_lavender.png | `84c65765f63b` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_oleander.png | `f2ee4bd66254` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_photinia.png | `c06c2e241486` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
@@ -936,11 +973,13 @@ Every texture made from a photo or a print was cropped, cut out or recoloured fr
 | leaf_shrub_pittosporum_tobira.png | `10af3cde5449` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_rose_bush.png | `fae71e51091a` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_rose_rugosa.png | `9e5446e35b98` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_shrub_rosemary.png | `1b70fb0f935a` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_ruschia.png | `157aeab16c4e` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_sagebrush.png | `eb57e0a599c1` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_tamarisk.png | `28e55a717b84` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_viburnum_opulus.png | `2096df85e322` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_shrub_viburnum_tinus.png | `d92736551e6b` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| leaf_snake_plant.png | `c58aa856e9d5` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_sophora.png | `bf7b82aac6ab` | [Sophora microphylla Aiton (AM AK376585).jpg](<https://commons.wikimedia.org/wiki/File:Sophora_microphylla_Aiton_(AM_AK376585).jpg>) | Scott, A M | CC BY 4.0 |
 | leaf_sophora_blossom.png | `a2d7e2079f06` | [Tui perched on top of kowhai branch full of flowers with sky background.jpg](<https://commons.wikimedia.org/wiki/File:Tui_perched_on_top_of_kowhai_branch_full_of_flowers_with_sky_background.jpg>) | Pseudopanax at English Wikipedia | Public domain |
 | leaf_sorbus.png | `fdb6ce844d1e` | [Sorbus aucuparia leaf fall colour.jpg](<https://commons.wikimedia.org/wiki/File:Sorbus_aucuparia_leaf_fall_colour.jpg>) | Borealis55 | Public domain |
@@ -976,6 +1015,7 @@ Every texture made from a photo or a print was cropped, cut out or recoloured fr
 | leaf_yucca_soaptree.png | `b35f9045319e` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | leaf_zelkova.png | `21698c974cbd` | [Zelkova serrata, Naturalis Biodiversity Center L.3986576](<https://www.gbif.org/occurrence/2626723319>) | Naturalis Biodiversity Center, specimen L.3986576 (CC0) | CC0 1.0 |
 | skirt_yucca.png | `72307fb55f1d` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
+| stem_sago_cycad.png | `5ddf557a9289` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | stem_shrub_pale.png | `61746f247fa5` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | twigs_shrub_hydrangea.png | `19a417782f5d` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |
 | twigs_shrub_hydrangea_paniculata.png | `fc105292efba` | drawn in code | 3DGeo-Flora contributors | CC-BY-4.0 |

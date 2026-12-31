@@ -2,6 +2,12 @@
 
 The library's own version follows the `library.lock` of [3DGeo-Tiles](https://github.com/MatthewDWilson/3DGeo-Tiles). Each model will gain its own version under ADR 0149. The history before 1.38.0 is in 3DGeo-Tiles' `packages/core/src/three_dgeo_tiles/vegetation/library/CHANGELOG.md`.
 
+## [1.49.0] — 2026-12-31
+
+- **New: ten plants of gardens and streets** (flora): agapanthus, azalea, bird of paradise, camellia, croton, ixora, lantana, rosemary, sago cycad and snake plant, most with a low version, each with its names.
+- **Release:** matches 3DGeo-Tiles 0.291.0 (library 1.49.0, commit 0c874580). 469 models and 517 textures. Only the 43 new files are uploaded here; the rest keep their addresses in v1.48.0 (489) and v1.45.0 (457).
+- **Check:** downloaded back, every file's sha256 matches the lock, and `library_release.py --check` gives 0 errors. Lock sha256 `3943f8ac1eb1ad56bbc3ccfc605b7e672cd68bf3203c401aa945d1d6a2e6038a`.
+
 ## [1.48.0] — 2026-12-31
 
 - **Plant names in every model** (owner, 31 December): the scientific name, common names by language (English for all; te reo Māori for New Zealand plants; Hawaiian for ʻōhiʻa) and a Wikipedia link where one exists, in each zip's `LICENCE.txt` and in `library-lock.json`. The catalogue records the source of each name: GBIF Backbone (CC BY 4.0), Wikidata (CC0), Flora of New Zealand (CC BY 3.0 NZ) and Cheeseman 1906 (public domain). Tree names: m12; plant names and te reo Māori: flora.
