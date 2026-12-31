@@ -2,6 +2,13 @@
 
 The library's own version follows the `library.lock` of [3DGeo-Tiles](https://github.com/MatthewDWilson/3DGeo-Tiles). Each model will gain its own version under ADR 0149. The history before 1.38.0 is in 3DGeo-Tiles' `packages/core/src/three_dgeo_tiles/vegetation/library/CHANGELOG.md`.
 
+## [1.48.0] — 2026-12-31
+
+- **Plant names in every model** (owner, 31 December): the scientific name, common names by language (English for all; te reo Māori for New Zealand plants; Hawaiian for ʻōhiʻa) and a Wikipedia link where one exists, in each zip's `LICENCE.txt` and in `library-lock.json`. The catalogue records the source of each name: GBIF Backbone (CC BY 4.0), Wikidata (CC0), Flora of New Zealand (CC BY 3.0 NZ) and Cheeseman 1906 (public domain). Tree names: m12; plant names and te reo Māori: flora.
+- **New since 1.45.0:** 13 desert plants, nine forest-floor plants and the bracken stalk fix. The organ pipe cactus, yucca and cholla keep their shape at mid range. Desert plants are corrected against open sources.
+- **Release:** matches 3DGeo-Tiles 0.290.1 (library 1.48.0, commit 063a435d). 453 models and 493 textures. Only the 492 new or changed files are uploaded here; the other 457 keep their addresses in v1.45.0.
+- **Check:** downloaded back, every file's sha256 matches the lock, and `library_release.py --check` gives 0 errors. Lock sha256 `18dcf79ff3bbcfd65cdae3c9583b50532402fe97b19a3c332f178c729eac299e`.
+
 ## [1.45.0] — 2026-12-30
 
 - **First per-model release** (ADR 0149): 880 files, 252.8 MB. It matches 3DGeo-Tiles 0.269.0 (library 1.45.0, commit 35b6d028), and it holds:
